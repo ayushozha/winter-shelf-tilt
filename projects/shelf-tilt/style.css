@@ -1,0 +1,39 @@
+:root{--paper:#f8f2e6;--ink:#2c221c;--signal:#af3c24;--accent:#f3bd43}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:17px/1.48 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,p{margin:0}
+main{width:min(1180px,92vw);margin:auto;padding-bottom:50px}
+header,header strong,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:82px;border-bottom:1px solid var(--ink);margin-bottom:35px}
+header strong{letter-spacing:-.045em;font-size:25px}
+h1{font:600 clamp(40px,5vw,76px)/1.03 Georgia,serif;letter-spacing:-.055em}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.035em}
+h1+p{margin:16px 0 28px;max-width:68ch}
+button,textarea,input,select{font:inherit;color:inherit;max-width:100%;min-width:0;background:none;border:1px solid currentColor;padding:10px 14px;border-radius:6px}
+textarea{display:block;resize:vertical;line-height:1.55;width:100%;margin:9px 0 18px}
+button{cursor:pointer;min-height:44px;font-weight:650}
+button:hover{box-shadow:0 0 0 2px var(--signal)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.primary,button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#reset{font-size:15px;padding:6px 18px;border-radius:40px}
+.grid{display:grid;grid-template-columns:1fr 1.65fr;gap:5%;align-items:start}
+.grid>*{min-width:0}
+small,label,summary{font-size:.88rem;font-weight:600}
+details{margin-top:32px;padding-top:16px;border-top:1px solid}
+summary{cursor:pointer}
+details p{margin-top:12px;max-width:77ch}
+a{color:inherit;text-underline-offset:.2em}
+[hidden]{display:none!important}
+@media(max-width:800px){header{height:68px;margin-bottom:24px}.grid{grid-template-columns:1fr;gap:24px}.row{flex-wrap:wrap}html{font-size:16px}}
+#width{width:100%;padding:0;accent-color:var(--signal);height:36px;margin-bottom:26px}
+#length,#count{font:700 30px Georgia}
+#stack{background:#fffaf1;font:18px/1.65 monospace}
+#group{width:100%}
+#error{color:var(--signal);margin-top:12px}
+#plan{padding:23px 30px 28px;background:#f0e4cf;border:1px solid #b19770;border-radius:7px}
+#case{max-height:445px;overflow:auto}
+.shelf{display:flex;align-items:end;border-bottom:7px solid #774b31;position:relative;margin-top:14px;min-height:82px;background:linear-gradient(0deg,#69462115,transparent)}
+.shelf i{font:bold min(16px,3.7vw) Georgia;font-style:normal;border-radius:4px 4px 0 0;display:grid;align-items:center;text-align:center;box-shadow:inset -6px 0 1px #0002,inset 0 5px #fff2,inset 0 -10px #0002;border:1px solid #0004;overflow:hidden}
+.shelf i:before,.shelf i:after{content:"";height:2px;border-block:1px solid;margin:0 8%;opacity:.7}
+.space{font-size:13px;text-align:right;margin-top:4px}
+@media(max-width:800px){#plan{padding:16px}#count{font-size:24px}#width{margin-bottom:8px}#stack{height:82px}#case{max-height:none}}

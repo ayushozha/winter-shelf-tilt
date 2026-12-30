@@ -1,0 +1,17 @@
+{
+  "name": "winter-shelf-tilt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Measure a pile of books and find the smallest number of shelves that can hold them. See how much space each arrangement leaves.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/shelf-tilt/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/shelf-tilt/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py shelf-tilt"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
