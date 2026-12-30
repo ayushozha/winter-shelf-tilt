@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shelf Tilt · Bookcase planner</title><link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg"></head>
+<body><main><header><strong><img alt="" width="34" height="34" src="mark.svg">Shelf Tilt</strong><button id="reset">Reset</button></header>
+<h1>Make room for every book.</h1><p>Group your books by spine width. Measure the clear span between uprights in millimetres.</p>
+<div class="grid"><section><div class="row"><label for="width">Shelf width</label><output id="length"></output></div><input type="range" min="120" max="600" step="5" id="width" value="160">
+<label for="stack">Each spine in mm · up to 16 books</label><textarea id="stack" rows="3" spellcheck="false">60, 52, 43, 66, 48, 39, 30, 20, 62, 41, 18</textarea>
+<button class="primary" id="group">Arrange books</button><p id="error" role="alert"></p></section>
+<section id="plan" aria-live="polite"><div class="row"><h2 id="count"></h2><span id="unused"></span></div><div id="case"></div></section></div>
+<details><summary>How the arrangement works</summary><p>Numbers on the spines indicate their original positions in the list. An exact search finds the fewest equal-width shelves. Space at the end of each shelf is free. Height, depth and shelf strength are outside this calculation.</p></details></main><script type="module" src="app.mjs"></script></body></html>
